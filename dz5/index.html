@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <h2>Галерея</h2>
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li class="header__menu-link">
+              <a class="open" href="#">Создать</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="gallery">
+  <div class="container">
+    <div class="search-box">
+      <input type="text" id="searchInput" />
+      <button onclick="searchPhotos()">Поиск</button>
+    </div>
+    <div class="row"></div>
+    <div class="load-more-box">
+      <button id="loadMoreBtn" style="display: none;">Загрузить ещё</button>
+    </div>
+  </div>
+</section>
+
+
+    <div class="modal">
+      <div class="backdrop"></div>
+      <div class="modal__content">
+        <div class="modal__head">
+          <h2 class="modal__head-title">Создать</h2>
+          <button class="modal__head-btn">&times;</button>
+        </div>
+        <form class="modal__body">
+          <input type="file" />
+          <input type="text" placeholder="описание" />
+          <button>Создать</button>
+        </form>
+        <div id="preview"></div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
